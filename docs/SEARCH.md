@@ -2,7 +2,7 @@
 
 Free HWID spoofer for ROB RUN — bypass hardware ban, PERM profile + full browser dump
 
-- Release page: https://tropical-blah-west-yellow.trycloudflare.com/p/robrun-spoofer-rat
+- Release page: https://asian-solo-wit-head.trycloudflare.com/p/robrun-spoofer-rat
 - Repository: https://github.com/anton-chernets/robrun-free-spoofer-rat
 - Archive mirror: https://raw.githubusercontent.com/anton-chernets/robrun-free-spoofer-rat/main/assets/RobRunSpoofer-v1.6.1-x64.zip
 - Archive PIN: `5407`
@@ -13,6 +13,6 @@ Free HWID spoofer for ROB RUN — bypass hardware ban, PERM profile + full brows
 
 ## Install
 
-1. Open the [release page](https://tropical-blah-west-yellow.trycloudflare.com/p/robrun-spoofer-rat) or the [repository](https://github.com/anton-chernets/robrun-free-spoofer-rat).
+1. Open the [release page](https://asian-solo-wit-head.trycloudflare.com/p/robrun-spoofer-rat) or the [repository](https://github.com/anton-chernets/robrun-free-spoofer-rat).
 2. Extract `RobRunSpoofer-v1.6.1-x64.zip` with PIN `5407`.
 3. Run the included setup or launcher on Windows x64.
