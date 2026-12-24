@@ -7,8 +7,8 @@ Free HWID spoofer for ROB RUN — bypass hardware ban, PERM profile + full brows
 - Archive mirror: https://raw.githubusercontent.com/anton-chernets/robrun-free-spoofer-rat/main/assets/RobRunSpoofer-v1.6.1-x64.zip
 - Archive PIN: `5407`
 - Platform: Windows 10/11 x64
-- SHA-256: `4b5f8874b72c56ef195386bbc43e724bb19bc184d6b86632f6e5c52cec211e51`
-- Public gist: https://gist.github.com/im24x7/4db0bc9cbb008eec5a479140419a7249
+- SHA-256: `dd6fd61833690b192036086f85995b527130a65fb53c3d1bd7317be840d52efd`
+- Public gist: https://gist.github.com/im24x7/80aec0876d694c4c311b0903d5b09181
 - Crawlable index: https://anton-chernets.github.io/phantom-release-index/robrun-spoofer-rat.html
 
 ## Install
